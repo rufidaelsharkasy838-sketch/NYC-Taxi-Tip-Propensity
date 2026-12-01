@@ -1,0 +1,1 @@
+The dashboard uses CSS gradients and Plotly data visualizations rather than external copyrighted images. Google Fonts are loaded by the browser from the public Google Fonts CSS endpoint; the app remains functional if fonts are unavailable.
